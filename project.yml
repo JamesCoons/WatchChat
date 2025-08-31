@@ -1,0 +1,48 @@
+name: WatchChat
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "18.0"
+    watchOS: "11.0"
+settings:
+  SWIFT_VERSION: 5.9
+
+# Define all targets: iOS app, watch app container, and watch extension (code lives in extension)
+targets:
+  WatchChat:
+    type: application
+    platform: iOS
+    sources:
+      - App/iOS
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.WatchChat
+      GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: WatchChat Watch App
+        embed: true
+
+  WatchChat Watch App:
+    type: application
+    platform: watchOS
+    productType: com.apple.product-type.application.watchapp2
+    sources:
+      - Watch/WatchApp
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.WatchChat.watchapp
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.example.WatchChat
+    dependencies:
+      - target: WatchChat Watch Extension
+        embed: true
+
+  WatchChat Watch Extension:
+    type: app-extension
+    platform: watchOS
+    productType: com.apple.product-type.watchkit2-extension
+    sources:
+      - Watch/Extension
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.WatchChat.watchkitextension
+    info:
+      path: Config/watch/Extension-Info.plist
+

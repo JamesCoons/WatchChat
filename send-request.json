@@ -1,0 +1,11 @@
+POST /realtime/session HTTP/1.1
+Host: YOUR-RELAY-URL
+Content-Type: application/json
+Authorization: Bearer {{USER_SESSION_TOKEN}}
+
+{
+  "deviceId": "4a5c0d1a-2e4e-4e6b-86b7-8f7e53e62a28",
+  "platform": "watchOS",
+  "app": "WatchChat",
+  "preferredModel": "gpt-realtime-preview"
+}

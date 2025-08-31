@@ -1,0 +1,42 @@
+Goal:
+
+Build a native watchOS app that uses the Realtime API over raw WebSockets. 
+watchOS supports URLSessionWebSocketTask, 
+and the Realtime API accepts audio and events over WebSocket without WebRTC. 
+Capture mic audio with AVAudioEngine, 
+stream it to Realtime, then play TTS audio returned by the model.  
+
+Key constraints to plan for:
+	•	WebRTC on watchOS is nonstandard. 
+		Use the WebSocket path, or proxy WebRTC through the iPhone if you must. 
+		The Realtime docs describe the WebSocket interface explicitly.  
+	
+	•	Networking is fine on watchOS 6+ where WebSocket is available. 
+		Test on real hardware for LTE and Bluetooth handoff to the phone.  ￼
+	
+		•	Protect your API key. 
+			Use a thin relay on your server to mint short-lived tokens for the watch app 
+			rather than embedding a static key. 
+			The Realtime docs show server-assisted session setup.  
+		
+		
+		Minimal implementation outline:
+	•	Set up a secure relay that creates Realtime sessions and returns a client token.
+	•	In the WatchKit app, open a URLSessionWebSocketTask to Realtime with that token.  ￼
+	•	Use AVAudioEngine to capture 16-bit PCM, packetize, 
+		and send as input audio frames; render returned audio to the speaker.  ￼
+	•	Keep interactions short to respect battery and foreground limits. 
+		Use the phone as a fallback transport when convenient.  ￼
+	
+	Docs for each piece:
+	•	Realtime over WebSockets and session flow. 
+		https://platform.openai.com/docs/guides/realtime-websocket ￼
+		
+	•	WebSockets on watchOS.  ￼
+		https://developer.apple.com/documentation/foundation/urlsessionwebsockettask?utm_source=chatgpt.com
+		
+	•	Audio capture and playback. 
+		https://developer.apple.com/documentation/avfaudio/avaudioengine?utm_source=chatgpt.com ￼
+
+Sketch Swift scaffolding for the WebSocket loop and the AVAudioEngine tap.
+

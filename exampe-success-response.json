@@ -1,0 +1,10 @@
+{
+  "wssURL": "wss://relay.yourdomain.com/v1/realtime?session=abc123",
+  "clientToken": "eyJhbGciOi...",
+  "model": "gpt-realtime-preview",
+  "inputSampleRate": 16000,
+  "outputSampleRate": 16000,
+  "encoding": "pcm16",
+  "useBinaryAudioFrames": true,
+  "expiresIn": 60
+}

@@ -1,0 +1,526 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		163841234ABE46B95D7B4DD6 /* RealtimeWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEAF62733BFE189664323B81 /* RealtimeWatchApp.swift */; };
+		176DE004B413E77DE4C31327 /* AudioIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA038D454D2A5072BFF35F67 /* AudioIO.swift */; };
+		4594D5714B6BA6CDED7390E5 /* WatchChat Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = CBF9FD46C61E604936C4C119 /* WatchChat Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		68824DB1A9E5532C837F3556 /* RealtimeWebSocketClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D242017C164B45B3309E011 /* RealtimeWebSocketClient.swift */; };
+		9BC29C5CEEC95632D6DB0317 /* WatchChatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432AC397C247A0410A1D437D /* WatchChatApp.swift */; };
+		B67AE9EC730BD6D525C9DA82 /* RealtimeProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 998974D8F29C92BBF13388B0 /* RealtimeProtocol.swift */; };
+		C116BFD9416B2A9B2B7890C1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670CE3E7DD609C49029B1A3E /* ContentView.swift */; };
+		CA073E021584D25B27BF5EE4 /* RealtimeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792FDF3C48B157CA47F6F833 /* RealtimeViewModel.swift */; };
+		D0B6CD9B33B81E069D1BCFF3 /* Configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB6CA2FFA8AA6162B03BD6F /* Configuration.swift */; };
+		F4AE9C8C3FD0A660DC85EA80 /* WatchChat Watch Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B9FA9BE16750A4C40C5CF879 /* WatchChat Watch Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		15165864EE1893512B1256EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2113F83991E5B42EB670C705 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D7CEA9CE07D219F3EB5E8A68;
+			remoteInfo = "WatchChat Watch Extension";
+		};
+		C7276540B21139A91B587841 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2113F83991E5B42EB670C705 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F8539D8145EBB493FE223E2B;
+			remoteInfo = "WatchChat Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		10024D614EE8AED61C545FA4 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				4594D5714B6BA6CDED7390E5 /* WatchChat Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC1D4B4F1DDD3A8D178A8FA8 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F4AE9C8C3FD0A660DC85EA80 /* WatchChat Watch Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1FB6CA2FFA8AA6162B03BD6F /* Configuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration.swift; sourceTree = "<group>"; };
+		432AC397C247A0410A1D437D /* WatchChatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchChatApp.swift; sourceTree = "<group>"; };
+		4D242017C164B45B3309E011 /* RealtimeWebSocketClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeWebSocketClient.swift; sourceTree = "<group>"; };
+		670CE3E7DD609C49029B1A3E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		792FDF3C48B157CA47F6F833 /* RealtimeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeViewModel.swift; sourceTree = "<group>"; };
+		998974D8F29C92BBF13388B0 /* RealtimeProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeProtocol.swift; sourceTree = "<group>"; };
+		9D460B9ECCC1E47F11F50F12 /* WatchChat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchChat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9FA9BE16750A4C40C5CF879 /* WatchChat Watch Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "WatchChat Watch Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBF9FD46C61E604936C4C119 /* WatchChat Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchChat Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEAF62733BFE189664323B81 /* RealtimeWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealtimeWatchApp.swift; sourceTree = "<group>"; };
+		E78F69A495B35E1919FF923A /* .keep */ = {isa = PBXFileReference; lastKnownFileType = text; path = .keep; sourceTree = "<group>"; };
+		FA038D454D2A5072BFF35F67 /* AudioIO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioIO.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		00E78956CB0193161A3F437B /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				FA038D454D2A5072BFF35F67 /* AudioIO.swift */,
+				1FB6CA2FFA8AA6162B03BD6F /* Configuration.swift */,
+				670CE3E7DD609C49029B1A3E /* ContentView.swift */,
+				998974D8F29C92BBF13388B0 /* RealtimeProtocol.swift */,
+				792FDF3C48B157CA47F6F833 /* RealtimeViewModel.swift */,
+				DEAF62733BFE189664323B81 /* RealtimeWatchApp.swift */,
+				4D242017C164B45B3309E011 /* RealtimeWebSocketClient.swift */,
+			);
+			name = Extension;
+			path = Watch/Extension;
+			sourceTree = "<group>";
+		};
+		0D9C042E5D9C33D40C09811C /* WatchApp */ = {
+			isa = PBXGroup;
+			children = (
+				E78F69A495B35E1919FF923A /* .keep */,
+			);
+			name = WatchApp;
+			path = Watch/WatchApp;
+			sourceTree = "<group>";
+		};
+		BEDAC0B1B54360CF3B8FF863 = {
+			isa = PBXGroup;
+			children = (
+				00E78956CB0193161A3F437B /* Extension */,
+				F24CCAE8E840463FFB81CEB2 /* iOS */,
+				0D9C042E5D9C33D40C09811C /* WatchApp */,
+				C8981C0C42E6D7951B6846A3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C8981C0C42E6D7951B6846A3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CBF9FD46C61E604936C4C119 /* WatchChat Watch App.app */,
+				B9FA9BE16750A4C40C5CF879 /* WatchChat Watch Extension.appex */,
+				9D460B9ECCC1E47F11F50F12 /* WatchChat.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F24CCAE8E840463FFB81CEB2 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				432AC397C247A0410A1D437D /* WatchChatApp.swift */,
+			);
+			name = iOS;
+			path = App/iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ADF41729B2BF3475D3C2777D /* WatchChat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5B4E230789B5BFD61CADA8B /* Build configuration list for PBXNativeTarget "WatchChat" */;
+			buildPhases = (
+				27E4A1174F2D241744EF3819 /* Sources */,
+				10024D614EE8AED61C545FA4 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FE5AD7732A3E596813B6B9CF /* PBXTargetDependency */,
+			);
+			name = WatchChat;
+			packageProductDependencies = (
+			);
+			productName = WatchChat;
+			productReference = 9D460B9ECCC1E47F11F50F12 /* WatchChat.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D7CEA9CE07D219F3EB5E8A68 /* WatchChat Watch Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 460F839D1A22620713211E41 /* Build configuration list for PBXNativeTarget "WatchChat Watch Extension" */;
+			buildPhases = (
+				013F6CF28BDC2C9A607D3603 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WatchChat Watch Extension";
+			packageProductDependencies = (
+			);
+			productName = "WatchChat Watch Extension";
+			productReference = B9FA9BE16750A4C40C5CF879 /* WatchChat Watch Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F8539D8145EBB493FE223E2B /* WatchChat Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E8659C3562131F6FDBF33A94 /* Build configuration list for PBXNativeTarget "WatchChat Watch App" */;
+			buildPhases = (
+				C6D8631E8A2137F8B1556CCF /* Sources */,
+				CC1D4B4F1DDD3A8D178A8FA8 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B73230B4E77F21372E5BCC1D /* PBXTargetDependency */,
+			);
+			name = "WatchChat Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WatchChat Watch App";
+			productReference = CBF9FD46C61E604936C4C119 /* WatchChat Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2113F83991E5B42EB670C705 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 6A420BA8BB9AF1F06A7B58B1 /* Build configuration list for PBXProject "WatchChat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BEDAC0B1B54360CF3B8FF863;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ADF41729B2BF3475D3C2777D /* WatchChat */,
+				F8539D8145EBB493FE223E2B /* WatchChat Watch App */,
+				D7CEA9CE07D219F3EB5E8A68 /* WatchChat Watch Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		013F6CF28BDC2C9A607D3603 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				176DE004B413E77DE4C31327 /* AudioIO.swift in Sources */,
+				D0B6CD9B33B81E069D1BCFF3 /* Configuration.swift in Sources */,
+				C116BFD9416B2A9B2B7890C1 /* ContentView.swift in Sources */,
+				B67AE9EC730BD6D525C9DA82 /* RealtimeProtocol.swift in Sources */,
+				CA073E021584D25B27BF5EE4 /* RealtimeViewModel.swift in Sources */,
+				163841234ABE46B95D7B4DD6 /* RealtimeWatchApp.swift in Sources */,
+				68824DB1A9E5532C837F3556 /* RealtimeWebSocketClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		27E4A1174F2D241744EF3819 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BC29C5CEEC95632D6DB0317 /* WatchChatApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6D8631E8A2137F8B1556CCF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B73230B4E77F21372E5BCC1D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D7CEA9CE07D219F3EB5E8A68 /* WatchChat Watch Extension */;
+			targetProxy = 15165864EE1893512B1256EE /* PBXContainerItemProxy */;
+		};
+		FE5AD7732A3E596813B6B9CF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F8539D8145EBB493FE223E2B /* WatchChat Watch App */;
+			targetProxy = C7276540B21139A91B587841 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		08B5DD422FC96E165F8BF7AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 94NU9FVA8M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.WatchChat;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchChat.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		3612C0E7397AF62F9F9AC279 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 94NU9FVA8M;
+				INFOPLIST_FILE = "Config/watch/Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchChat.watchkitextension;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		3994696DF2BFC49E2CFA76FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		890A1C1C014232EF6553A9BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 94NU9FVA8M;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchChat;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		899FB44CA6B8B6F870F57338 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		B19CEA8781489BFFB53FC241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = "Config/watch/Extension-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchChat.watchkitextension;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		C9306C8EC78D16F6FF361194 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchChat;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D06742AF3D3638529B094296 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.example.WatchChat;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WatchChat.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		460F839D1A22620713211E41 /* Build configuration list for PBXNativeTarget "WatchChat Watch Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3612C0E7397AF62F9F9AC279 /* Debug */,
+				B19CEA8781489BFFB53FC241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6A420BA8BB9AF1F06A7B58B1 /* Build configuration list for PBXProject "WatchChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				899FB44CA6B8B6F870F57338 /* Debug */,
+				3994696DF2BFC49E2CFA76FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E8659C3562131F6FDBF33A94 /* Build configuration list for PBXNativeTarget "WatchChat Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				08B5DD422FC96E165F8BF7AB /* Debug */,
+				D06742AF3D3638529B094296 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F5B4E230789B5BFD61CADA8B /* Build configuration list for PBXNativeTarget "WatchChat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				890A1C1C014232EF6553A9BF /* Debug */,
+				C9306C8EC78D16F6FF361194 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2113F83991E5B42EB670C705 /* Project object */;
+}
